@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "266700393748",
+    "project_id": "minimees",
+    "storage_bucket": "minimees.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266700393748:android:a4f5aa2a835acf3f93c601",
+        "android_client_info": {
+          "package_name": "com.example.messaging_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaQNyPRSFUBfvleW1pd-wJrcqzPuLeSKA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

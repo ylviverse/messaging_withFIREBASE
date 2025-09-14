@@ -1,0 +1,2 @@
+echo '#include "Pods/Target Support Files/Pods-Runner/Pods-Runner.profile.xcconfig"' > ios/Flutter/Profile.xcconfig
+echo '#include "Generated.xcconfig"' >> ios/Flutter/Profile.xcconfig
